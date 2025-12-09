@@ -1,0 +1,6 @@
+[submodule "frontend"]
+	path = frontend
+	url = https://github.com/AyushRawal/se3-frontend.git
+[submodule "backend"]
+	path = backend
+	url = https://github.com/AyushRawal/se3-backend.git
